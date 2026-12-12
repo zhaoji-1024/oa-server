@@ -61,7 +61,7 @@ import { TransformInterceptor } from './common/interceptors/transform.intercepto
         synchronize: false,
 
         // 开发期打印实际执行的 SQL，方便学习和排查；上线可关掉
-        logging: true,
+        logging: process.env.NODE_ENV !== 'production',
       }),
     }),
 
